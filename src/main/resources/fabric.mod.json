@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "magic-apple-final",
+  "version": "1.0.0",
+  "name": "Magic Apple Final",
+  "description": "Add a Magic Apple that gives Speed II for 30 seconds when eaten",
+  "authors": ["ali77sina"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.magicapplefinal.MagicAppleFinalMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
